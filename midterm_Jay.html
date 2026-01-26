@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>HTML Registration Form Midterm</title>
+</head>
+
+<style>
+
+#bg-video
+{
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -1;
+  object-fit: cover;
+}
+
+</style>
+
+
+<body style="color: white"> 
+
+<video autoplay muted loop id="bg-video">
+<source src="C:\Users\SL2-09\Downloads\ama-hymn-lyrics-1080-ytshorts.savetube.me.mp4">
+</video>
+<center>
+<div class="content">
+ <form style="text-aligned: center">
+
+  <fieldset style="text-aligned: center">
+
+   <legend>Registration</legend>
+
+  <label >Full Name</label> <br>
+  <input type="text" name="name"> <br>
+  <label>Student ID</label> <br>
+  <input type="text" name="student id"> <br> <br>
+  
+  <label style="font-size: 20px">Gender</label> <br>
+  <input type="radio" id="gender" name="gender" value="gender">Male <br>
+  <input type="radio" id="gender" name="gender" value="gender">Female <br> <br>
+  
+  <label style="font-size: 20px">Course</label>
+  <input type="text" name="course"> <br> <br>
+
+  <label style="font-size: 20px">Year Level</label> <br>
+  <input type="radio" id="year_level" name="year_level" value="year_level">1st Year <br>
+  <input type="radio" id="year\_level" name="year\_level" value="year\_level">2nd Year <br>
+  <input type="radio" id="year\_level" name="year\_level" value="year\_level">3rd Year <br>
+  <input type="radio" id="year\_level" name="year\_level" value="year\_level">4th Year <br> <br>
+
+  <label style="font-size: 20px">Subjects Enrolled</label> <br>
+  <input type="checkbox" id="subject" name="subject" value="subject">Web Development <br>
+  <input type="checkbox" id="subject" name="subject" value="subject">Database Management <br>
+  <input type="checkbox" id="subject" name="subject" value="subject">Programming<br>
+  <input type="checkbox" id="subject" name="subject" value="subject">Networking <br> <br>
+
+
+  <label>Email Address</label> <br>
+  <textarea></textarea> <br>
+  <label>Password</label> <br>
+  <textarea></textarea> <br> <br> <br>
+
+  <button onclick="alert('The Form is submitted');">Submit</button>
+  <input type="reset">
+  
+  
+
+
+  
+
+  
+    </fieldset>
+
+</form>
+</div>
+</center>
+</body>
+
+
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Duterte</title>
+<link rel="stylesheet" href="design.css">
+</head>
+
+<body>
+
+    <form method="post" action="duterte.php" class="form">
+
+        <p class="line">First Name:</p>
+        <input type="text" name="first" class="box" required>
+
+        <p class="line">Last Name:</p>
+        <input type="text" name="last" class="box" required>
+
+        <p class="line">Contact Preffered</p>
+        <input type="radio" name="contact" value="Number" id="Number">
+        <label for="Number">Number</label>
+        <br>
+        
+        <input type="radio" name="contact" value="email" id="email">
+        <label for="email">Email</label>
+        <br>
+        <input type="text" name="detail" class="box" placeholder="Enter your contact detail" required>
+
+        
+        <p class="line">Potential Places to live: </p>
+        <select name="city" id="cities" class="city">
+            <label for="cities">Choose the city:</label>
+            <option name="manila">Manila</option>
+            <option name="cebu">Cebu</option>
+            <option name="davao">davao</option>
+        </select>
+        <br>
+
+        <p>Input a Comment Here</p>
+        <input type="text" name="comment" class="text" required>
+
+        <br>
+        <br>
+
+
+        
+
+        <input type="submit" value="Submit Information" class="submit">
+
+
+
+    </form>
+
+    <form method="post" action="duterte.php">
+        <p>Mortgage Calculator</p>
+        <div class="column">
+        <p>Amount Financed:</p>
+        <input type="text" name="amount" class="tbox">
+        <p>Interest Rate: </p>
+        <input type="text" name="rate" class="tbox">
+        </div>
+
+        <button type="submit" class="calculate">Calculate</button>
+
+    </form>
+
+
+</body>
+</html>
